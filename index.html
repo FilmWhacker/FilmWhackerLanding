@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Filmwhacker Media Studio | Data-Driven Digital Storytelling</title>
+    
+    <!-- Tailwind CSS Engine for Quick Styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            bg: '#09090b', // zinc-950
+                            card: '#18181b', // zinc-900
+                            text: '#fafafa', // zinc-50
+                            muted: '#a1a1aa', // zinc-400
+                            accent: '#e4e4e7' // zinc-200
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-brand-bg text-brand-text font-sans antialiased selection:bg-white selection:text-black">
+
+    <!-- Header / Nav -->
+    <nav class="border-b border-zinc-800 bg-brand-bg/90 backdrop-blur-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <div class="text-2xl font-black tracking-tighter text-white">
+                FILMWHACKER
+            </div>
+            <div class="flex items-center gap-2">
+                <a href="#contact" class="bg-white text-black font-semibold text-sm px-4 py-2 rounded hover:bg-brand-accent transition">
+                    Business Inquiries
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="max-w-5xl mx-auto px-6 py-24 md:py-32 text-center border-b border-zinc-900">
+        <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight mb-6 bg-gradient-to-b from-white to-zinc-400 bg-clip-text text-transparent">
+            Scale. Engagement. Return.
+        </h1>
+        <p class="text-xl md:text-2xl text-brand-muted max-w-3xl mx-auto mb-10 leading-relaxed">
+            Leveraging proprietary AI-assisted production pipelines to build high-pacing, high-retention faceless video brands across global platforms.
+        </p>
+        <div class="flex gap-4 justify-center">
+            <a href="#portfolio" class="bg-zinc-800 text-white font-semibold px-6 py-3 rounded-md hover:bg-zinc-700 transition">
+                Explore Publications
+            </a>
+        </div>
+    </header>
+
+    <!-- Portfolio Grid -->
+    <main id="portfolio" class="max-w-7xl mx-auto px-6 py-24">
+        <h2 class="text-sm font-semibold text-brand-muted uppercase tracking-widest text-center mb-4">
+            The Digital Publication Portfolio
+        </h2>
+        <p class="text-3xl font-bold text-center text-white mb-16 tracking-tight">Focusing on High-Value Niches</p>
+        
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="bg-brand-card p-8 rounded-2xl border border-zinc-800 hover:border-zinc-700 transition">
+                <div class="text-zinc-600 text-xs font-mono mb-2">FINANCE/PSYCHOLOGY</div>
+                <h3 class="text-2xl font-bold text-white mb-3">Capital Tactics</h3>
+                <p class="text-brand-muted text-sm leading-relaxed">Analyzing corporate manipulation, psychological pricing, and hidden wealth strategies.</p>
+            </div>
+            <div class="bg-brand-card p-8 rounded-2xl border border-zinc-800 hover:border-zinc-700 transition">
+                <div class="text-zinc-600 text-xs font-mono mb-2">TRUE SUSPENSE</div>
+                <h3 class="text-2xl font-bold text-white mb-3">Vault Of Malice</h3>
+                <p class="text-brand-muted text-sm leading-relaxed">Immersive, high-retention storytelling focused on real-world cold cases and anomalies.</p>
+            </div>
+            <div class="bg-brand-card p-8 rounded-2xl border border-zinc-800 hover:border-zinc-700 transition">
+                <div class="text-zinc-600 text-xs font-mono mb-2">DARK HISTORY</div>
+                <h3 class="text-2xl font-bold text-white mb-3">Chronos Tales</h3>
+                <p class="text-brand-muted text-sm leading-relaxed">Cinematic documentaries of bizarre or pivotal historical events.</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Contact Section -->
+    <section id="contact" class="bg-brand-card border-y border-zinc-800">
+        <div class="max-w-4xl mx-auto px-6 py-24 text-center">
+            <h2 class="text-4xl font-extrabold text-white tracking-tight mb-6 tracking-tighter">Partnership Inquiries</h2>
+            <p class="text-lg text-brand-muted mb-10 leading-relaxed">
+                Open to strategic partnerships, direct brand sponsorships, and acquisition inquiries.
+            </p>
+            <a href="mailto:admin@filmwhacker.com" class="inline-block bg-white text-black font-semibold px-8 py-4 rounded-md hover:bg-brand-accent transition text-lg">
+                Contact Production
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="max-w-7xl mx-auto px-6 py-12 text-center text-zinc-700 text-sm">
+        &copy; 2024 Filmwhacker Media Studio. Managed via automated infrastructure.
+    </footer>
+
+</body>
+</html>
